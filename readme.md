@@ -2,10 +2,6 @@
 
 # <picture><source media="(prefers-color-scheme: dark)" srcset="assets/svg/logo-light.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/svg/logo-dark.svg" /><img src="assets/svg/logo-light.svg" width="220" height="40" alt="Logo Digitalbank" /></picture>
 
-
-
-
-
 **Landing Page desenvolvida a partir de um desafio do Frontend Mentor**
 
 *Projeto de estudo e prática com arquitetura AXIS*
